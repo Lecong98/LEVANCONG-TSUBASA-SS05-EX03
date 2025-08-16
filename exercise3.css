@@ -1,0 +1,21 @@
+a {
+  text-decoration: none;
+  color: black;
+  padding: 50px;
+
+}
+button {
+  background-color:#f0f0f0;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+button:active {
+  background-color: red;
+  border-radius: 4px;
+
+}
+a:active{
+    color: white;
+}
